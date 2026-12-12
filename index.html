@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ochoyo Tech Enterprises | IT services in Makurdi, Nigeria</title>
+<meta name="description" content="Ochoyo Tech Enterprises builds websites, mobile apps and business email, and provides IT support for businesses in Makurdi, Benue State, Nigeria.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230B2A3C'/><path d='M12 62c14-18 24 14 38-4s24-8 38-26' fill='none' stroke='%233CC5BC' stroke-width='9' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg:#F5F8F8; --ink:#0B2A3C; --muted:#4A6572; --line:#D3DEE2;
+    --river:#12857F; --accent:#E0A21B; --band:#0B2A3C; --band-ink:#EAF3F4; --band-muted:#9DB8C2;
+    --btn-bg:#0B2A3C; --btn-ink:#F5F8F8;
+    --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body:"Figtree", "Segoe UI", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#0A1A24; --ink:#E7F0F2; --muted:#9DB4BD; --line:#1F3A48;
+      --river:#3CC5BC; --band:#0F2F42; --btn-bg:#E7F0F2; --btn-ink:#0A1A24;
+    }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--body); font-size:1.0625rem; line-height:1.65; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }
+  .wrap { width:min(1080px, 100% - 2.5rem); margin-inline:auto; }
+
+  header { padding:1.25rem 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+  .brand { font-family:var(--display); font-weight:700; font-size:1.15rem; text-decoration:none; letter-spacing:-.01em; }
+  nav { display:flex; gap:1.5rem; flex-wrap:wrap; font-weight:500; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--ink); text-decoration:underline; text-underline-offset:6px; text-decoration-color:var(--accent); text-decoration-thickness:2px; }
+
+  .hero { padding:clamp(3rem, 9vw, 7rem) 0 0; position:relative; overflow:hidden; }
+  h1 { font-family:var(--display); font-weight:700; font-size:clamp(2.4rem, 7vw, 5rem); line-height:1.04; letter-spacing:-.03em; margin:0 0 1.5rem; max-width:15ch; }
+  .lede { font-size:clamp(1.1rem, 2.2vw, 1.3rem); color:var(--muted); max-width:46ch; margin:0 0 2rem; }
+  .actions { display:flex; gap:.875rem; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:.85rem 1.5rem; border-radius:999px; font-weight:600; text-decoration:none; border:2px solid var(--btn-bg); }
+  .btn.primary { background:var(--btn-bg); color:var(--btn-ink); }
+  .btn.ghost { color:var(--ink); }
+  .btn:hover { transform:translateY(-2px); transition:transform .15s; }
+
+  .river { display:block; width:100%; height:auto; margin-top:clamp(2rem, 6vw, 4rem); }
+  .river path { fill:none; stroke-linecap:round; stroke-dasharray:1800; stroke-dashoffset:1800; animation:flow 2.6s ease-out forwards; }
+  .river .r1 { stroke:var(--river); stroke-width:5; }
+  .river .r2 { stroke:var(--river); stroke-width:3; opacity:.55; animation-delay:.25s; }
+  .river .r3 { stroke:var(--accent); stroke-width:2; opacity:.9; animation-delay:.5s; }
+  @keyframes flow { to { stroke-dashoffset:0; } }
+
+  section { padding:clamp(3.5rem, 8vw, 6rem) 0; }
+  .split { display:grid; grid-template-columns:1fr 1.6fr; gap:clamp(1.5rem, 5vw, 4rem); }
+  h2 { font-family:var(--display); font-weight:700; font-size:clamp(1.7rem, 4vw, 2.5rem); line-height:1.15; letter-spacing:-.02em; margin:0; }
+  .sub { color:var(--muted); margin:.75rem 0 0; max-width:30ch; }
+
+  .services { list-style:none; margin:0; padding:0; }
+  .services li { padding:1.5rem 0; border-top:1px solid var(--line); display:grid; grid-template-columns:1fr; gap:.25rem; }
+  .services li:last-child { border-bottom:1px solid var(--line); }
+  .services h3 { font-family:var(--display); font-size:1.3rem; margin:0; letter-spacing:-.01em; }
+  .services p { margin:0; color:var(--muted); max-width:52ch; }
+
+  dl { margin:0; display:grid; grid-template-columns:max-content 1fr; gap:.9rem 2rem; }
+  dt { color:var(--muted); font-weight:500; }
+  dd { margin:0; font-weight:500; }
+  .about p { margin:0 0 1.25rem; max-width:56ch; }
+
+  .contact { background:var(--band); color:var(--band-ink); }
+  .contact .sub { color:var(--band-muted); }
+  .contact-links { display:grid; gap:1.25rem; }
+  .contact-links a { font-family:var(--display); font-weight:700; font-size:clamp(1.3rem, 3.6vw, 2rem); letter-spacing:-.02em; text-decoration:none; overflow-wrap:anywhere; width:fit-content; border-bottom:3px solid var(--accent); }
+  .contact-links a:hover { border-bottom-color:var(--band-ink); }
+  .contact-links small { display:block; color:var(--band-muted); font-size:.95rem; margin-bottom:.15rem; }
+  address { font-style:normal; color:var(--band-muted); margin-top:.5rem; }
+
+  footer { padding:2rem 0 2.5rem; color:var(--muted); font-size:.9rem; }
+  footer p { margin:.2rem 0; }
+
+  @media (max-width:760px) {
+    .split { grid-template-columns:1fr; }
+    dl { grid-template-columns:1fr; gap:.1rem; }
+    dd { margin-bottom:.9rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .river path { animation:none; stroke-dashoffset:0; }
+    html { scroll-behavior:auto; }
+    .btn:hover { transform:none; }
+  }
+
+  .legal { border-top:1px solid var(--line); }
+  .legal .wrap { max-width:760px; }
+  .legal h2 { margin-bottom:.4rem; }
+  .legal .updated { color:var(--muted); margin:0 0 1.5rem; }
+  .legal h3 { font-family:var(--display); font-size:1.2rem; margin:2rem 0 .4rem; letter-spacing:-.01em; }
+  .legal p, .legal li { max-width:64ch; }
+  .legal ul { padding-left:1.25rem; }
+  .legal a { text-decoration-color:var(--accent); text-underline-offset:4px; text-decoration-thickness:2px; }
+  section[id] { scroll-margin-top:1rem; }
+  footer nav { margin-bottom:1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/" data-route="top">Ochoyo Tech Enterprises</a>
+    <nav aria-label="Main">
+      <a href="/services" data-route="services">Services</a>
+      <a href="/about" data-route="about">About</a>
+      <a href="/contact" data-route="contact">Contact</a>
+      <a href="/privacy" data-route="privacy">Privacy</a>
+      <a href="/terms" data-route="terms">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Technology that keeps your business moving.</h1>
+      <p class="lede">We build websites and apps, set up business email, and keep computers and networks running for businesses in Makurdi and across Nigeria.</p>
+      <div class="actions">
+        <a class="btn primary" href="/contact" data-route="contact">Start a project</a>
+        <a class="btn ghost" href="/services" data-route="services">See what we do</a>
+      </div>
+    </div>
+    <svg class="river" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+      <path class="r1" d="M0 130 C150 40 260 200 420 120 S700 30 850 110 1050 170 1200 70"/>
+      <path class="r2" d="M0 160 C170 80 290 220 450 150 S720 70 880 140 1060 190 1200 110"/>
+      <path class="r3" d="M0 100 C140 20 250 170 410 95 S690 10 840 85 1040 140 1200 45"/>
+    </svg>
+  </div>
+
+  <section id="services">
+    <div class="wrap split">
+      <div>
+        <h2>What we do</h2>
+        <p class="sub">Practical IT work for small and growing businesses.</p>
+      </div>
+      <ul class="services">
+        <li>
+          <h3>Websites and web apps</h3>
+          <p>Business sites, online stores and custom tools that load quickly on a phone, even on slow data.</p>
+        </li>
+        <li>
+          <h3>Mobile apps</h3>
+          <p>Android and iOS apps for your customers or your own team.</p>
+        </li>
+        <li>
+          <h3>IT support and setup</h3>
+          <p>Computers, Wi-Fi and software installed properly and fixed when something breaks.</p>
+        </li>
+        <li>
+          <h3>Business email and domains</h3>
+          <p>Professional addresses like you@yourbusiness.ng, set up so your messages reach the inbox.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>About us</h2>
+      </div>
+      <div>
+        <p>Ochoyo Tech Enterprises is an IT services business based in Makurdi, Benue State. It is run by Moses Ochoyo Aledu, who works directly with every client from first call to final delivery.</p>
+        <dl>
+          <dt>Business name</dt><dd>Ochoyo Tech Enterprises</dd>
+          <dt>Owner</dt><dd>Moses Ochoyo Aledu</dd>
+          <dt>Registration</dt><dd>Business name no. 10051586, Corporate Affairs Commission, Nigeria</dd>
+          <dt>Line of business</dt><dd>IT services</dd>
+          <dt>Address</dt><dd>23, Deeper Life Junction, Uniagric, Makurdi, Benue State, Nigeria</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap split">
+      <div>
+        <h2>Tell us what you need</h2>
+        <p class="sub">Send a message or call. We usually reply within one working day.</p>
+      </div>
+      <div class="contact-links">
+        <div>
+          <small>Email</small>
+          <a href="mailto:info@ochoyotech.name.ng">info@ochoyotech.name.ng</a>
+        </div>
+        <div>
+          <small>Phone</small>
+          <a href="tel:+2347077331251">+234 707 733 1251</a>
+        </div>
+        <div>
+          <small>WhatsApp</small>
+          <a href="https://wa.me/2347077331251">Chat with us</a>
+        </div>
+        <address>23, Deeper Life Junction, Uniagric, Makurdi, Benue State, Nigeria</address>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="legal">
+    <div class="wrap">
+      <h2>Privacy policy</h2>
+      <p class="updated">Last updated: 12 December 2026</p>
+      <p>Ochoyo Tech Enterprises (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is a registered business in Makurdi, Benue State, Nigeria (business name no. 10051586). This policy explains what personal information we collect, why, and what choices you have.</p>
+
+    <h3>What we collect</h3>
+    <p>This website does not use accounts, advertising or analytics cookies. We only receive personal information that you choose to send us by email, phone call or WhatsApp, such as your name, email address, phone number and the details of your request.</p>
+    <p>The site loads fonts from Google Fonts, so Google may receive your IP address and browser details when a page loads.</p>
+
+    <h3>How we use it</h3>
+    <ul>
+      <li>To reply to your messages and give you quotes.</li>
+      <li>To deliver and support services you have asked for.</li>
+      <li>To meet legal and tax obligations.</li>
+    </ul>
+
+    <h3>Sharing</h3>
+    <p>We do not sell your information. We share it only with service providers who help us run our business, such as website hosting and email delivery, and where the law requires it.</p>
+
+    <h3>How long we keep it</h3>
+    <p>We keep enquiries and project records only as long as needed for the purposes above, or as long as the law requires.</p>
+
+    <h3>Your rights</h3>
+    <p>Under the Nigeria Data Protection Act 2023, you can ask to see the personal information we hold about you, correct it, or ask us to delete it. You can also complain to the Nigeria Data Protection Commission. To make a request, email <a href="mailto:info@ochoyotech.name.ng">info@ochoyotech.name.ng</a>.</p>
+
+    <h3>Apps we publish</h3>
+    <p>If an app we publish collects personal information, the app&rsquo;s store listing and this policy will say what it collects, why, and how to ask for deletion.</p>
+
+    <h3>Children</h3>
+    <p>Our website and services are not aimed at children under 18, and we do not knowingly collect their information.</p>
+
+    <h3>Changes</h3>
+    <p>If we change this policy, we will update the date at the top of this page.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about privacy: <a href="mailto:info@ochoyotech.name.ng">info@ochoyotech.name.ng</a> or +234 707 733 1251.</p>
+    </div>
+  </section>
+
+  <section id="terms" class="legal">
+    <div class="wrap">
+      <h2>Terms of use</h2>
+      <p class="updated">Last updated: 12 December 2026</p>
+      <p>By using this website you agree to these terms. If you do not agree, please do not use the site.</p>
+
+    <h3>About us</h3>
+    <p>This website is run by Ochoyo Tech Enterprises, a registered business name (no. 10051586) with its principal place of business at 23, Deeper Life Junction, Uniagric, Makurdi, Benue State, Nigeria.</p>
+
+    <h3>Using the website</h3>
+    <p>You may use this site for lawful purposes only. Please do not try to disrupt it, gain unauthorised access, or use it to send spam or harmful content.</p>
+
+    <h3>Our services</h3>
+    <p>The information on this site describes what we do in general terms. Work for a client is agreed separately, in a written quote or agreement that sets out the scope, price and timeline. If that agreement and these terms differ, the agreement applies to that work.</p>
+
+    <h3>Intellectual property</h3>
+    <p>The text, design and logo on this site belong to Ochoyo Tech Enterprises unless stated otherwise. Please do not copy them without our permission.</p>
+
+    <h3>No guarantees</h3>
+    <p>We aim to keep this site accurate and available, but it is provided as it is. We do not promise that it will always be error-free or uninterrupted.</p>
+
+    <h3>Limit of liability</h3>
+    <p>To the extent the law allows, we are not liable for losses that result from using this website or relying on its content. Nothing here limits any right you have under Nigerian law that cannot be limited.</p>
+
+    <h3>Governing law</h3>
+    <p>These terms are governed by the laws of the Federal Republic of Nigeria.</p>
+
+    <h3>Changes</h3>
+    <p>We may update these terms. The date at the top shows when they last changed.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about these terms: <a href="mailto:info@ochoyotech.name.ng">info@ochoyotech.name.ng</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="/privacy" data-route="privacy">Privacy policy</a>
+      <a href="/terms" data-route="terms">Terms of use</a>
+      <a href="/contact" data-route="contact">Contact</a>
+    </nav>
+    <p>&copy; 2026 Ochoyo Tech Enterprises. All rights reserved.</p>
+    <p>Registered business name no. 10051586, Corporate Affairs Commission, Nigeria.</p>
+  </div>
+</footer>
+
+
+<script>
+  // One-page navigation: /services, /about, /contact, /privacy and /terms all scroll to a section of this page.
+  (function () {
+    var ids = ["services", "about", "contact", "privacy", "terms"];
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function show(id, smooth) {
+      var el = id === "top" ? document.body : document.getElementById(id);
+      if (!el) return;
+      if (id === "top") window.scrollTo({ top: 0, behavior: smooth && !calm ? "smooth" : "auto" });
+      else el.scrollIntoView({ behavior: smooth && !calm ? "smooth" : "auto" });
+    }
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest("a[data-route]");
+      if (!a) return;
+      e.preventDefault();
+      var id = a.getAttribute("data-route");
+      history.pushState({}, "", id === "top" ? "/" : "/" + id);
+      show(id, true);
+    });
+    window.addEventListener("popstate", function () {
+      var p = location.pathname.replace(/\/+$/, "").slice(1);
+      show(ids.indexOf(p) > -1 ? p : "top", true);
+    });
+    var start = location.pathname.replace(/\/+$/, "").slice(1);
+    if (ids.indexOf(start) > -1) window.addEventListener("load", function () { show(start, false); });
+  })();
+</script>
+</body>
+</html>
